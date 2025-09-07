@@ -1,0 +1,25 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Android
+/android/.gradle/
+/android/app/build/
+/build/
+
+# iOS
+/ios/Pods/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+
+# Archivos compilados
+*.apk
+*.ipa
+*.so
+
+# Archivos del IDE
+.idea/
+.vscode/
+*.iml
